@@ -358,7 +358,7 @@ def k_of_n(flags, k: int, n: int) -> list:
 
 def hysteresis(values, enter: float, leave: float) -> list:
     e, l = float(enter), float(leave)
-    for v, what is ((e, "enter"), (l, "leave")):
+    for v, what in ((e, "enter"), (l, "leave")):
         if v < 0.0 or v > 1.0:
             raise EventError("hysterisis must leave below where it enters")
     
@@ -371,7 +371,7 @@ def hysteresis(values, enter: float, leave: float) -> list:
                 on = False
         else:
             if s >= e:
-                on = true
+                on = True
         out.append(on)
     
     return out

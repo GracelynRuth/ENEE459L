@@ -1,0 +1,82 @@
+{
+  "file": "test_voice_1.wav",
+  "header_consistency": {
+    "agrees": true,
+    "mismatches": [],
+    "duration": {
+      "samples": 441000,
+      "seconds": 10.0,
+      "remainder": 0,
+      "whole": true
+    }
+  },
+  "wav_structure": {
+    "samples": 441000,
+    "block_align": 2,
+    "byte_rate": 88200,
+    "data_bytes": 882000,
+    "header_bytes": 44,
+    "total_bytes": 882044
+  },
+  "level_report": {
+    "peak": 0.012329477828302866,
+    "rms": 0.0018185142762401952,
+    "peak_dbfs": -38.18110632062188,
+    "rms_dbfs": -54.8056657033704,
+    "crest_db": 16.624559382748522,
+    "clipped": 0,
+    "samples": 441000,
+    "clip_rate": 0.0,
+    "silent": false,
+    "too_hot": false,
+    "too_quiet": false,
+    "usable": true
+  },
+  "resolution": {
+    "full_scale_range_db": 96.329598608,
+    "bits_in_use": 9.658,
+    "wasted_bits": 6.342
+  },
+  "stage_e_gaps": {
+    "present": [
+      "sample_rate",
+      "bit_depth",
+      "channels"
+    ],
+    "missing": [
+      "device_name",
+      "capture_gain",
+      "mic_distance_cm",
+      "mic_polar_pattern",
+      "room_acoustic_treatment",
+      "ambient_noise_level",
+      "preamp_model",
+      "filter_highpass_hz",
+      "target_signal_type",
+      "operator_notes"
+    ],
+    "blank": [],
+    "complete": false,
+    "in_header": [
+      "sample_rate",
+      "channels",
+      "bit_depth"
+    ],
+    "hand_written": [
+      "device_name",
+      "capture_gain",
+      "mic_distance_cm",
+      "mic_polar_pattern",
+      "room_acoustic_treatment",
+      "ambient_noise_level",
+      "preamp_model",
+      "filter_highpass_hz",
+      "target_signal_type",
+      "operator_notes"
+    ]
+  },
+  "verdicts": {
+    "level_sentence": "peak -38.18 dBFS, RMS -54.81 dBFS, crest 16.62 dB",
+    "record_sentence": "3 of 13 choices are named: present; missing; blank; complete; in_header; hand_written"
+  }
+}

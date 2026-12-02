@@ -290,7 +290,7 @@ def confusion(values, labels, threshold: float) -> dict:
         "tp": tp,
         "fp": fp,
         "tn": tn,
-        "fn": fn.
+        "fn": fn,
         "windows": len(scores)
     }
 

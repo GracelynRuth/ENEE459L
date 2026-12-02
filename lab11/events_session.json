@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "lab": "lab11",
+  "generated": "2026-12-02T18:35:14.006357+00:00",
+  "device_id": "local-workstation",
+  "audio": {
+    "name": "test_voice_1.wav",
+    "source": "/home/student/ENEE459L/lab11/test_voice_1.wav",
+    "sha256": "2dc4d882703ba5c6fe1641bfc40725b807c1d7cf8e3f59ee6381ed4b855d14f0",
+    "sample_rate": 44100,
+    "channels": 1,
+    "bit_depth": 16,
+    "seconds": 10.0,
+    "samples": 441000
+  },
+  "conditions": {
+    "power_mode": "MAXN",
+    "jetpack": "6.0",
+    "trt_version": "8.6.2",
+    "cuda_version": "12.2",
+    "compute_capability": "8.7"
+  },
+  "plan": {
+    "sample_rate": 44100,
+    "block_ms": 10.0,
+    "ring_blocks": 16,
+    "window_s": 1.0,
+    "hop_s": 0.1,
+    "k": 3,
+    "n": 5,
+    "threshold": 0.6,
+    "enter": 0.6,
+    "leave": 0.4,
+    "refractory_s": 1.0,
+    "collar_s": 0.5,
+    "event_s": 0.5,
+    "infer_ms": 5.0,
+    "ft_per_hour_max": 6.0,
+    "stated": {
+      "ring_ms": 160.0,
+      "latency_ms": 805.0,
+      "decisions_per_hour": 36000.0
+    }
+  },
+  "events": {
+    "collar_s": 0.5,
+    "predicted_s": [
+      0.9,
+      8.6
+    ],
+    "truth_s": [
+      0.9,
+      2.9000000000000004,
+      5.1000000000000005
+    ],
+    "log": [
+      {
+        "onset_s": 0.9,
+        "index": 9,
+        "score": 0.8278406412701423,
+        "windows": 5
+      },
+      {
+        "onset_s": 8.6,
+        "index": 86,
+        "score": 0.6368013893381926,
+        "windows": 5
+      }
+    ]
+  },
+  "record": {
+    "match_before": {
+      "matches": [
+        {
+          "truth_s": 0.9,
+          "predicted_s": 0.7000000000000001,
+          "delta_s": -0.19999999999999996
+        }
+      ],
+      "hits": 1,
+      "misses": 2,
+      "false_alarms": 2,
+      "collar_s": 0.5
+    },
+    "rates_before": {
+      "recall": 0.3333333333333333,
+      "false_alarms": 2,
+      "false_alarms_per_hour": 720.0,
+      "seconds": 10.0
+    },
+    "match_after": {
+      "matches": [
+        {
+          "truth_s": 0.9,
+          "predicted_s": 0.9,
+          "delta_s": 0.0
+        }
+      ],
+      "hits": 1,
+      "misses": 2,
+      "false_alarms": 1,
+      "collar_s": 0.5
+    },
+    "rates_after": {
+      "recall": 0.3333333333333333,
+      "false_alarms": 1,
+      "false_alarms_per_hour": 360.0,
+      "seconds": 10.0
+    },
+    "latency_after": {
+      "count": 1,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "worst_ms": 0.0
+    },
+    "smoothing_trade": {
+      "rate_before": 720.0,
+      "rate_after": 360.0,
+      "rate_factor": 2.0,
+      "recall_before": 0.3333333333333333,
+      "recall_after": 0.3333333333333333,
+      "latency_ms": 200.0
+    },
+    "sentences": {
+      "match": "1 hits, 2 misses and 1 false alarms under a 500 ms collar; recall 0.333",
+      "latency": "1 hits, worst 0 ms, median 0 ms, mean 0 ms",
+      "trade": "720.0 false alarms an hour became 360.0, a factor of 2.00; recall 0.333 to 0.333, so the vote gained 0.000 of it and 200 ms of latency"
+    }
+  }
+}
